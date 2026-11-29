@@ -21,6 +21,7 @@ This project adds a thermistor-based temperature reading to compensate for the d
 - Measuring angle: 15°
 - Trigger signal: 10 µs TTL pulse
 - Minimum measurement cycle: 60 ms
+
 **Datasheet:** [https://cdn.sparkfun.com/datasheets/Sensors/Proximity/HCSR04.pdf]
 
 ## Parts List
